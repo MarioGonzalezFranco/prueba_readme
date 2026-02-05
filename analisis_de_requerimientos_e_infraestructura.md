@@ -4,13 +4,10 @@
 ---
 
 ## 1. Integrantes del grupo
-- Nombre completo - Carnet'
-- Nombre completo - Carnet'
-- Nombre completo - Carnet'
-- Nombre completo - Carnet'
-- Nombre completo - Carnet
-
----
+Carlos Ernesto Castillo Aguirre – CA100922
+Wendy Cristabel Hernández Urías – HU10022
+Mario Enrique Gonzalez Franco – GF100822
+Francisco Isaac Gálvez Acevedo - GA100422
 
 ## 2. Introducción del caso
 
@@ -37,16 +34,16 @@ La empresa:
 A continuación se listan los requerimientos iniciales utilizados para esta práctica.
 
 ### Requerimiento 1
-**Descripción:**  alta disponibilidad
-**Origen (necesidad):**  
+**Descripción:** El sistema debe mantenerse disponible durante la jornada laboral para permitir la continuidad de las operaciones
+**Origen (necesidad):** Las caidas del sistema interrumpen el trabajo del personal y afectan directamente la productividad diaria.
 
 ### Requerimiento 2
-**Descripción:**  
-**Origen (necesidad):**  
+**Descripción:** El sistema debe garantizar la integridad de los documentos y evitar la perdida o sobreescritura de información
+**Origen (necesidad):** Se han reportado pérdidas de archivos y versiones incorrectas, lo que compromete la confiabilidad de la información.
 
 ### Requerimiento 3
-**Descripción:**  
-**Origen (necesidad):**  
+**Descripción:** El sistema debe responder de manera aceptable cuando múltiples usuarios acceden de manera simultánea
+**Origen (necesidad):** Durante horas pico el sistema se vuelve lento, afectando el desempeño de los usuarios.
 
 ---
 
@@ -54,8 +51,8 @@ A continuación se listan los requerimientos iniciales utilizados para esta prá
 
 ### 4.1 Instrumento de recopilación utilizado
 
-- **Tipo de instrumento:** (cuestionario)  
-- **Justificación de la elección:**  datos inmediatos
+- **Tipo de instrumento:** Encuesta
+- **Justificación de la elección:** La encuesta permite recopilar de forma rápida y directa la percepción de los usuarios sobre el funcionamiento del sistema y los problemas que enfrentan durante su uso diario.
 
 ### 4.2 Preguntas utilizadas
 
