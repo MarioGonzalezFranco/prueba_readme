@@ -71,7 +71,7 @@ A continuación se listan los requerimientos iniciales utilizados para esta prá
 |--------------|---------------|----------------|-------------------|---------------|
 | Req. 1 - alta disponibilidad |si| si | si | Las caidas impredecibles afectan la operación diaria y fueron confirmada por los usuarios  |
 | Req. 2 - integridad de archivos | si | si | si | La perdida y sobreescritura de informacion es un problema critico reportado directamente. |
-| Req. 3 | S¡ / No | S¡ / No | S¡ / No | |
+| Req. 3 - rendimiento multiusuario | si | si | si | La lentitud horas pico fue identificada cuando varios empleados usan el sistema |
 
 ---
 
@@ -82,14 +82,14 @@ A continuación se listan los requerimientos iniciales utilizados para esta prá
 | Requerimiento | Impacto Operativo (Alto/Medio/Bajo) | Criticidad Técnica (Alta/Media/Baja) | Prioridad Final |
 |--------------|-------------------------------------|--------------------------------------|----------------|
 | Req. 1 - alta disponibilidad | alto | alta | alta |
-| Req. 2 | | | |
-| Req. 3 | | | |
+| Req. 2 - integridad de archivos | alto | alta | alta |
+| Req. 3 - rendimiento multiusuario| medio | media | media |
 
 ### 5.2 Justificación de prioridades
 
 - **Requerimiento 1:**  (alta disponibilidad)  las caidas del sistema detienen completamente el trabajo del personal. Desde el punto de vista técnico, comprometen la estabilidad general del sistema.
-- **Requerimiento 2:**  
-- **Requerimiento 3:**  
+- **Requerimiento 2:**  (alta prioridad) La pérdida de información afecta directamente la confiabilidad del sistema. Técnicamente es crítico porque los datos son el activo principal de la organización.
+- **Requerimiento 3:**  (media prioridad) La lentitud reduce la productividad, pero no detiene totalmente la operación. Puede abordarse después de asegurar la estabilidad y protección de datos.
 
 ---
 
@@ -97,24 +97,24 @@ A continuación se listan los requerimientos iniciales utilizados para esta prá
 
 ### 6.1 Requerimientos analizados (alta prioridad)
 
-- Requerimiento seleccionado 1  
-- Requerimiento seleccionado 2  
+- Alta disponibilidad del sistema
+- Integridad y persistencia de archivos
 
 ---
 
 ### 6.2 Recursos de infraestructura involucrados
 
-#### Requerimiento 1
-- Procesamiento:  
-- Memoria:  
-- Almacenamiento:  
-- Red:  
+#### Requerimiento 1 - Alta disponibilidad del sistema 
+- Procesamiento: Afectado. Una sobrecarga de procesamiento puede provocar caídas del sistema durante la jornada laboral.
+- Memoria: Afectada. El uso excesivo de memoria puede generar bloqueos o interrupciones del sistema. 
+- Almacenamiento:  No afectado directamente. El problema principal no está relacionado con el acceso o capacidad de almacenamiento
+- Red: Afectada. Fallas o saturación de la red pueden impedir el acceso al sistema y causar indisponibilidad.
 
-#### Requerimiento 2
-- Procesamiento:  
-- Memoria:  
-- Almacenamiento:  
-- Red:  
+#### Requerimiento 2 - Integridad y persistencia de archivos
+- Procesamiento:  Afectado. Errores durante el procesamiento pueden interrumpir el guardado correcto de los archivos.
+- Memoria:  Afectada. Fallos de memoria pueden causar pérdida de datos temporales no guardados.
+- Almacenamiento:  Afectado. Es el recurso principal involucrado en la pérdida o sobrescritura de información
+- Red:  No afectada directamente. La integridad de los archivos no depende directamente de la red en este escenario.
 
 ---
 
@@ -122,5 +122,5 @@ A continuación se listan los requerimientos iniciales utilizados para esta prá
 
 | Requerimiento | Riesgo identificado | Posible SPOF | Justificación |
 |--------------|--------------------|--------------|---------------|
-| Req. 1 | | | |
-| Req. 2 | | | |
+| Req. 1 - Alta disponibilidad del sistema | Sobrecarga de recursos de procesamiento y memoria durante horas de alta demanda. | Dependencia de un único entorno de ejecución para el sistema.| La falta de capacidad para manejar picos de uso puede provocar interrupciones frecuentes del servicio. |
+| Req. 2 - Integridad y persistencia de archivos | Corrupción o pérdida de datos durante operaciones de guardado.| Uso de un único repositorio de almacenamiento sin mecanismos de respaldo.| La ausencia de protección ante fallos puede ocasionar pérdida irreversible de información crítica.|
